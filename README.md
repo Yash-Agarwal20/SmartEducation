@@ -1,5 +1,7 @@
 # Smart Education & Student Intelligence System
 
+**Live demo:** [Open the Streamlit application](https://smarteducation.streamlit.app/)
+
 An early-warning assistant for **college and university advisers**. It uses four neural-network models and one dashboard to answer: *how many subjects will this student clear, will they drop out, will their attendance fall below 75%, and how do students feel about their courses?* Every number comes with plain-language reasons.
 
 **New here? Read `docs/PROJECT_GUIDE.md` first** (20 minutes: which data trains which model, how the deep-learning code works, every short form explained).
